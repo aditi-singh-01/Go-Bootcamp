@@ -1,0 +1,69 @@
+{
+  "cartId": "CART-78901",
+  "userId": "USER-12345",
+
+  "items": [
+    {
+      "productId": "P1001",
+      "name": "Wireless Bluetooth Headphones",
+      "image": "https://example.com/products/headphones-thumb.jpg",
+
+      "quantity": 2,
+      "price": 3499,
+      "currency": "INR",
+
+      "discount": {
+        "type": "percentage",
+        "value": 10,
+        "discountedAmount": 349
+      },
+
+      "tax": {
+        "percentage": 18,
+        "taxAmount": 563.82
+      },
+
+      "finalItemPrice": 3713.82
+    },
+
+    {
+      "productId": "P2044",
+      "name": "USB-C Fast Charger",
+      "image": "https://example.com/products/charger-thumb.jpg",
+
+      "quantity": 1,
+      "price": 799,
+      "currency": "INR",
+
+      "discount": null,
+      "tax": {
+        "percentage": 18,
+        "taxAmount": 143.82
+      },
+
+      "finalItemPrice": 942.82
+    }
+  ],
+
+  "pricingSummary": {
+    "subtotal": 7797,
+    "totalDiscount": 349,
+    "taxTotal": 707.64,
+    "shippingFee": 0,
+    "coupon": {
+      "code": "NEW10",
+      "discountAmount": 200
+    },
+    "grandTotal": 7955.64,
+    "currency": "INR"
+  },
+
+  "delivery": {
+    "estimatedDeliveryDays": 4,
+    "shippingMethod": "Standard"
+  },
+
+  "status": "active", 
+  "createdAt": "2025-11-28T11:00:00Z",
+  "updatedAt": "2025-11-28T11:15:00Z"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "12345",
+  "username": "aditi_singh",
+  "name": {
+    "first": "Aditi",
+    "last": "Singh"
+  },
+  "email": "aditi.singh@rapido.bike",
+  "phone": "+919685279948",
+  "age": 24,
+  "gender": "female",
+  
+  "address": {
+    "street": "123 Sarjapur Rd",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560001",
+    "country": "India"
+  },
+
+  "profileImageUrl": "https://example.com/profile/12345.jpg",
+  
+  "roles": ["user", "admin"],
+  "isActive": true,
+
+  "preferences": {
+    "language": "en",
+    "theme": "dark",
+    "notifications": {
+      "email": true,
+      "sms": false,
+      "push": true
+    }
+  },
+
+  "createdAt": "2025-11-28T10:00:00Z",
+  "updatedAt": "2025-11-28T10:15:00Z"
+}
