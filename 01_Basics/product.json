@@ -1,0 +1,93 @@
+{
+  "id": "P1001",
+  "barcode": "8901234567890",
+  "name": "Wireless Bluetooth Headphones",
+  "shortDescription": "Noise-cancelling wireless headphones with 20-hour battery life.",
+  "description": "High-quality over-ear Bluetooth headphones with advanced noise cancellation, comfortable cushioning, and premium sound.",
+  
+  "brand": "SoundWave",
+  "manufacturer": {
+    "name": "SoundWave Industries",
+    "address": "Plot 45, Tech Park, Bangalore, India",
+    "contactEmail": "support@soundwave.com"
+  },
+
+  "category": "Electronics",
+  "subCategory": "Audio",
+  "tags": ["wireless", "headphones", "bluetooth", "noise-cancellation", "audio"],
+
+  "pricing": {
+    "currency": "INR",
+    "mrp": 3999,
+    "sellingPrice": 3499,
+    "taxPercentage": 18,
+    "discountPercentage": 12,
+    "finalPrice": 3079
+  },
+
+  "stock": {
+    "quantity": 150,
+    "warehouseLocation": "BLR-WH-14",
+    "inStock": true
+  },
+
+  "image": "https://example.com/products/headphones-thumb.jpg",
+
+  "videos": [
+    {
+      "url": "https://example.com/videos/product-demo.mp4",
+      "type": "demo"
+    }
+  ],
+
+  "specifications": {
+    "color": "Black",
+    "modelNumber": "SW2025-BK",
+    "batteryLife": "20 hours",
+    "chargingTime": "2 hours",
+    "bluetoothVersion": "5.2",
+    "wirelessRange": "10 meters",
+    "driverSize": "40mm",
+    "noiseCancellation": true,
+    "microphone": true,
+    "weight": "250g",
+    "warranty": "1 year"
+  },
+
+  "dimensions": {
+    "width": "18cm",
+    "height": "22cm",
+    "depth": "7cm",
+    "packageWeight": "400g"
+  },
+
+  "shipping": {
+    "freeShipping": true,
+    "estimatedDeliveryDays": 4,
+    "availableCountries": ["India", "Nepal", "Bangladesh"],
+    "returnPolicy": "10-day easy return"
+  },
+
+  "ratings": {
+    "average": 4.5,
+    "reviewCount": 850,
+    "fiveStarCount": 600,
+    "fourStarCount": 180,
+    "threeStarCount": 40,
+    "twoStarCount": 20,
+    "oneStarCount": 10
+  },
+
+  "seller": {
+    "id": "S9001",
+    "name": "TechZone Retail",
+    "rating": 4.7
+  },
+
+  "meta": {
+    "createdAt": "2025-11-28T10:00:00Z",
+    "updatedAt": "2025-11-28T10:30:00Z",
+    "isActive": true,
+    "visibility": "public"
+  }
+}

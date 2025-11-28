@@ -1,0 +1,111 @@
+{
+  "orderId": "ORD-20251128-98765",
+  "userId": "USER-12345",
+
+  "status": "processing",
+  "paymentStatus": "paid",
+  "orderType": "online",
+
+  "items": [
+    {
+      "productId": "P1001",
+      "name": "Wireless Bluetooth Headphones",
+      "sku": "SW-HDP-2025-BLK",
+      "image": "https://example.com/products/headphones-thumb.jpg",
+
+      "quantity": 1,
+      "unitPrice": 3499,
+      "currency": "INR",
+
+      "discount": {
+        "type": "percentage",
+        "value": 10,
+        "discountAmount": 349
+      },
+
+      "tax": {
+        "percentage": 18,
+        "taxAmount": 566.82
+      },
+
+      "finalItemPrice": 3716.82,
+      "sellerId": "SELLER-9012"
+    }
+  ],
+
+  "pricing": {
+    "subtotal": 3499,
+    "discountTotal": 349,
+    "taxTotal": 566.82,
+    "shippingFee": 49,
+    "coupon": {
+      "code": "NEWUSER50",
+      "discountAmount": 50
+    },
+    "grandTotal": 3766.82,
+    "currency": "INR"
+  },
+
+  "shippingAddress": {
+    "name": "Aditi Singh",
+    "phone": "+919685279948",
+    "street": "123 Sarjapur Rd",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560001",
+    "country": "India",
+    "landmark": ""
+  },
+
+  "billingAddress": {
+    "name": "Aditi Singh",
+    "phone": "+919685279948",
+    "street": "123 Sarjapur Rd",
+    "city": "Bangalore",
+    "state": "Karnataka",
+    "postalCode": "560001",
+    "country": "India"
+  },
+
+  "tracking": {
+    "trackingId": "TRK-567890",
+    "courier": "BlueDart",
+    "status": "dispatched",
+    "estimatedDelivery": "2025-12-02T18:00:00Z",
+    "history": [
+      {
+        "status": "order_placed",
+        "timestamp": "2025-11-28T11:05:00Z"
+      },
+      {
+        "status": "packed",
+        "timestamp": "2025-11-28T14:10:00Z"
+      },
+      {
+        "status": "dispatched",
+        "timestamp": "2025-11-28T16:45:00Z"
+      }
+    ]
+  },
+
+  "payment": {
+    "paymentId": "PAY-9081726",
+    "method": "UPI",
+    "status": "success",
+    "transactionTime": "2025-11-28T11:06:10Z",
+    "upiId": "aditi@oksbi"
+  },
+
+  "invoice": {
+    "invoiceId": "INV-20251128-5567",
+    "generatedAt": "2025-11-28T11:10:00Z",
+    "downloadUrl": "https://example.com/invoices/INV-20251128-5567.pdf"
+  },
+
+  "meta": {
+    "createdAt": "2025-11-28T11:05:00Z",
+    "updatedAt": "2025-11-28T16:45:00Z",
+    "notes": "Leave package at reception if not available",
+    "isGiftOrder": false
+  }
+}

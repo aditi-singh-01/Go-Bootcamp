@@ -132,7 +132,6 @@ func check(ctx context.Context, url string) (string, time.Duration, error) {
 	}
 
 	client := &http.Client{
-		// A small transport and overall timeout keep things responsive.
 		Timeout: 6 * time.Second,
 	}
 
@@ -151,7 +150,7 @@ func check(ctx context.Context, url string) (string, time.Duration, error) {
 	return "DOWN", elapsed, fmt.Errorf("status code %d", resp.StatusCode)
 }
 
-// printer drains the results channel and prints human-friendly lines.
+
 func printer(ctx context.Context, in <-chan Result, wg *sync.WaitGroup) {
 	defer wg.Done()
 	for {
